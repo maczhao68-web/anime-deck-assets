@@ -1,6 +1,6 @@
 # 织梦live 订阅目录
 
-- **织梦动漫 · Kazumi**（13 个来源）：`https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/index.json`
+- **织梦动漫 · Kazumi**（14 个来源）：`https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/index.json`
 - **织梦漫画 · CopyManga20**（5 个来源）：`https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/manga/copymanga-copy20/index.json`
 
 目录 JSON：`https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/catalog.json`

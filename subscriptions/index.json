@@ -20,13 +20,22 @@
       "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/001-2ceee426b3.json"
     },
     {
+      "name": "blbl",
+      "version": "1.0",
+      "useNativePlayer": true,
+      "antiCrawlerEnabled": false,
+      "author": "",
+      "lastUpdate": 1797516060000,
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/002-1da0869b85.json"
+    },
+    {
       "name": "cyfz",
       "version": "1.1",
       "useNativePlayer": true,
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797219464000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/002-981fa6d915.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/003-981fa6d915.json"
     },
     {
       "name": "dalvdm",
@@ -35,7 +44,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1792049112000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/003-e593626df6.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/004-e593626df6.json"
     },
     {
       "name": "DM84",
@@ -44,7 +53,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797152170000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/004-92bfb89b82.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/005-92bfb89b82.json"
     },
     {
       "name": "Fantuan",
@@ -53,7 +62,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797221594000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/005-bde069b133.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/006-bde069b133.json"
     },
     {
       "name": "giriGiriLove",
@@ -62,7 +71,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1794578485000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/006-e6db4fcd30.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/007-e6db4fcd30.json"
     },
     {
       "name": "LMM",
@@ -71,7 +80,7 @@
       "antiCrawlerEnabled": true,
       "author": "",
       "lastUpdate": 1797171907000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/007-106f66af63.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/008-106f66af63.json"
     },
     {
       "name": "mgnacg",
@@ -80,7 +89,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1792059072000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/008-541760a57e.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/009-541760a57e.json"
     },
     {
       "name": "moonci",
@@ -89,7 +98,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1792401354000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/009-b1fac91e7e.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/010-b1fac91e7e.json"
     },
     {
       "name": "mutefun",
@@ -98,7 +107,7 @@
       "antiCrawlerEnabled": true,
       "author": "",
       "lastUpdate": 1793442148000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/010-a9d6820db3.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/011-a9d6820db3.json"
     },
     {
       "name": "xzh",
@@ -107,7 +116,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1796649647000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/011-5b8bf1980d.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/012-5b8bf1980d.json"
     },
     {
       "name": "zakoway",
@@ -116,15 +125,15 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797180082000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/012-e37ce1667f.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/013-e37ce1667f.json"
     },
     {
       "name": "Tachiyomi: CopyManga",
       "pkg": "eu.kanade.tachiyomi.extension.zh.copymanga",
-      "apk": "tachiyomi-zh.copymanga-v1.6.89.apk",
+      "apk": "tachiyomi-zh.copymanga-v1.6.90.apk",
       "lang": "zh",
-      "code": 89,
-      "version": "1.6.89",
+      "code": 90,
+      "version": "1.6.90",
       "nsfw": 1,
       "sources": [
         {
@@ -138,10 +147,10 @@
     {
       "name": "Tachiyomi: VomicMHPlus",
       "pkg": "eu.kanade.tachiyomi.extension.zh.vomicmh",
-      "apk": "tachiyomi-zh.vomicmh-v1.6.4.apk",
+      "apk": "tachiyomi-zh.vomicmh-v1.6.5.apk",
       "lang": "zh",
-      "code": 4,
-      "version": "1.6.4",
+      "code": 5,
+      "version": "1.6.5",
       "nsfw": 0,
       "sources": [
         {
@@ -155,10 +164,10 @@
     {
       "name": "Tachiyomi: BaoziManhuaPlus",
       "pkg": "eu.kanade.tachiyomi.extension.zh.baozimanhuaplus",
-      "apk": "tachiyomi-zh.baozimanhuaplus-v1.6.8.apk",
+      "apk": "tachiyomi-zh.baozimanhuaplus-v1.6.9.apk",
       "lang": "zh",
-      "code": 8,
-      "version": "1.6.8",
+      "code": 9,
+      "version": "1.6.9",
       "nsfw": 0,
       "sources": [
         {
@@ -172,10 +181,10 @@
     {
       "name": "Tachiyomi: ManwaYuPlus",
       "pkg": "eu.kanade.tachiyomi.extension.zh.manwayuplus",
-      "apk": "tachiyomi-zh.manwayuplus-v1.6.11.apk",
+      "apk": "tachiyomi-zh.manwayuplus-v1.6.12.apk",
       "lang": "zh",
-      "code": 11,
-      "version": "1.6.11",
+      "code": 12,
+      "version": "1.6.12",
       "nsfw": 1,
       "sources": [
         {
@@ -199,9 +208,9 @@
           "baseUrl": "https://m.hipmh.com"
         }
       ],
-      "apk": "tachiyomi-zh.hipmh-v1.6.1.apk",
-      "code": 1,
-      "version": "1.6.1"
+      "apk": "tachiyomi-zh.hipmh-v1.6.2.apk",
+      "code": 2,
+      "version": "1.6.2"
     }
   ]
 }

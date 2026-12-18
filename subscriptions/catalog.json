@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T08:36:38.884685+00:00",
+  "updatedAt": "2026-12-18T08:25:01.964621+00:00",
   "repositories": [
     {
       "id": "kazumi",
-      "name": "Kazumi",
+      "name": "织梦动漫 · Kazumi",
       "kind": "anime",
       "upstream": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json",
       "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/index.json",
-      "count": 13,
+      "count": 14,
       "licenseIncluded": true
     },
     {
       "id": "copymanga-copy20",
-      "name": "CopyManga20",
+      "name": "织梦漫画 · CopyManga20",
       "kind": "manga",
       "upstream": "https://raw.githubusercontent.com/LittleSurvival/copymanga-copy20/repo/index.min.json",
       "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/manga/copymanga-copy20/index.json",

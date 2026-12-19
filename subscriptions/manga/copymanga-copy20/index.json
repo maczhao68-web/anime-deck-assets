@@ -1,5 +1,5 @@
 {
-  "name": "织梦漫画 · CopyManga20",
+  "name": "CopyManga20",
   "kind": "manga",
   "sources": [
     {
@@ -83,9 +83,9 @@
           "baseUrl": "https://m.hipmh.com"
         }
       ],
-      "apk": "tachiyomi-zh.hipmh-v1.6.2.apk",
-      "code": 2,
-      "version": "1.6.2"
+      "apk": "tachiyomi-zh.hipmh-v1.6.3.apk",
+      "code": 3,
+      "version": "1.6.3"
     }
   ]
 }

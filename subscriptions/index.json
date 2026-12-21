@@ -20,22 +20,13 @@
       "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/001-2ceee426b3.json"
     },
     {
-      "name": "blbl",
-      "version": "1.0",
-      "useNativePlayer": true,
-      "antiCrawlerEnabled": false,
-      "author": "",
-      "lastUpdate": 1797516060000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/002-1da0869b85.json"
-    },
-    {
       "name": "cyfz",
       "version": "1.1",
       "useNativePlayer": true,
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797219464000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/003-981fa6d915.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/002-981fa6d915.json"
     },
     {
       "name": "dalvdm",
@@ -44,7 +35,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1792049112000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/004-e593626df6.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/003-e593626df6.json"
     },
     {
       "name": "DM84",
@@ -53,7 +44,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797152170000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/005-92bfb89b82.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/004-92bfb89b82.json"
     },
     {
       "name": "Fantuan",
@@ -62,7 +53,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797221594000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/006-bde069b133.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/005-bde069b133.json"
     },
     {
       "name": "giriGiriLove",
@@ -71,7 +62,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1794578485000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/007-e6db4fcd30.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/006-e6db4fcd30.json"
     },
     {
       "name": "LMM",
@@ -80,25 +71,25 @@
       "antiCrawlerEnabled": true,
       "author": "",
       "lastUpdate": 1797171907000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/008-106f66af63.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/007-106f66af63.json"
     },
     {
       "name": "lzizy",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "useNativePlayer": true,
       "antiCrawlerEnabled": false,
       "author": "",
-      "lastUpdate": 1797654252000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/009-f2fed76ae9.json"
+      "lastUpdate": 1797822113000,
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/008-f2fed76ae9.json"
     },
     {
-      "name": "mgnacg",
-      "version": "1.2",
+      "name": "mifun",
+      "version": "1.1",
       "useNativePlayer": true,
       "antiCrawlerEnabled": false,
       "author": "",
-      "lastUpdate": 1792059072000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/010-541760a57e.json"
+      "lastUpdate": 1797775922000,
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/009-7d99870bf8.json"
     },
     {
       "name": "moonci",
@@ -107,7 +98,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1792401354000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/011-b1fac91e7e.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/010-b1fac91e7e.json"
     },
     {
       "name": "mutefun",
@@ -116,7 +107,7 @@
       "antiCrawlerEnabled": true,
       "author": "",
       "lastUpdate": 1793442148000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/012-a9d6820db3.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/011-a9d6820db3.json"
     },
     {
       "name": "xzh",
@@ -125,7 +116,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1796649647000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/013-5b8bf1980d.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/012-5b8bf1980d.json"
     },
     {
       "name": "zakoway",
@@ -134,7 +125,7 @@
       "antiCrawlerEnabled": false,
       "author": "",
       "lastUpdate": 1797180082000,
-      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/014-e37ce1667f.json"
+      "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/rules/013-e37ce1667f.json"
     },
     {
       "name": "Tachiyomi: CopyManga",

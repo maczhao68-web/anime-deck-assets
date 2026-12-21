@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T08:24:27.212942+00:00",
+  "updatedAt": "2026-12-21T09:03:27.933391+00:00",
   "repositories": [
     {
       "id": "kazumi",
@@ -8,7 +8,7 @@
       "kind": "anime",
       "upstream": "https://raw.githubusercontent.com/Predidit/KazumiRules/main/index.json",
       "url": "https://raw.githubusercontent.com/maczhao68-web/anime-deck-assets/main/subscriptions/anime/kazumi/index.json",
-      "count": 15,
+      "count": 14,
       "licenseIncluded": true
     },
     {
